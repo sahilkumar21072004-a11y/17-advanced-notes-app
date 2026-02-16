@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Notes App</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="app">
+
+  <h1>📝 Notes App</h1>
+
+  <!-- Controls -->
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search notes..." />
+    <button onclick="toggleTheme()">🌙 Theme</button>
+  </div>
+
+  <!-- Add Note -->
+  <div class="add-note">
+    <textarea id="noteInput" placeholder="Write your note..."></textarea>
+    <button onclick="addNote()">Add Note</button>
+  </div>
+
+  <!-- Notes List -->
+  <div id="notesContainer" class="notes"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
